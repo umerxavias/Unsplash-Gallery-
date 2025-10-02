@@ -1,8 +1,14 @@
 {
-  "name": "lumina-gallery",
+  "name": "umer-gallery",
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "author": {
+    "name": "Umer Khan",
+    "id": "402280",
+    "email": "umer.khan.402280@example.com"
+  },
+  "description": "A modern, advanced photo gallery application created by Umer Khan (ID: 402280)",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -22,9 +28,9 @@
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
     "framer-motion": "^10.16.16",
-    "lucide-react": "^0.303.0",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1",
+    "lucide-react": "^0.263.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
     "react-intersection-observer": "^9.5.3",
     "react-router-dom": "^6.20.1",
     "react-virtualized": "^9.22.5",
